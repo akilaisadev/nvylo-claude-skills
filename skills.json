@@ -1,0 +1,25 @@
+{
+  "$schema": "https://agentskills.io/schemas/skills.json",
+  "company": "NVYLO",
+  "version": "1.0.0",
+  "skillsDir": "./skills",
+  "skills": [
+    { "name": "nvylo", "path": "./skills/nvylo/SKILL.md", "division": "orchestrator" },
+    { "name": "nvylo-grill", "path": "./skills/nvylo-grill/SKILL.md", "division": "architecture" },
+    { "name": "nvylo-architect", "path": "./skills/nvylo-architect/SKILL.md", "division": "architecture" },
+    { "name": "nvylo-ui-ux", "path": "./skills/nvylo-ui-ux/SKILL.md", "division": "design" },
+    { "name": "nvylo-design-system", "path": "./skills/nvylo-design-system/SKILL.md", "division": "design" },
+    { "name": "nvylo-web-frontend", "path": "./skills/nvylo-web-frontend/SKILL.md", "division": "web" },
+    { "name": "nvylo-backend-api", "path": "./skills/nvylo-backend-api/SKILL.md", "division": "backend" },
+    { "name": "nvylo-database", "path": "./skills/nvylo-database/SKILL.md", "division": "data" },
+    { "name": "nvylo-tdd", "path": "./skills/nvylo-tdd/SKILL.md", "division": "qa" },
+    { "name": "nvylo-e2e-qa", "path": "./skills/nvylo-e2e-qa/SKILL.md", "division": "qa" },
+    { "name": "nvylo-devops-infra", "path": "./skills/nvylo-devops-infra/SKILL.md", "division": "devops" },
+    { "name": "nvylo-observability-sre", "path": "./skills/nvylo-observability-sre/SKILL.md", "division": "sre" },
+    { "name": "nvylo-appsec", "path": "./skills/nvylo-appsec/SKILL.md", "division": "security" },
+    { "name": "nvylo-debug", "path": "./skills/nvylo-debug/SKILL.md", "division": "engineering" },
+    { "name": "nvylo-review-git", "path": "./skills/nvylo-review-git/SKILL.md", "division": "engineering" },
+    { "name": "nvylo-mobile", "path": "./skills/nvylo-mobile/SKILL.md", "division": "mobile" },
+    { "name": "nvylo-verify-gate", "path": "./skills/nvylo-verify-gate/SKILL.md", "division": "meta" }
+  ]
+}

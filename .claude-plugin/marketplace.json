@@ -1,0 +1,65 @@
+{
+  "name": "nvylo-skills",
+  "owner": {
+    "name": "akilaisadev",
+    "url": "https://github.com/akilaisadev"
+  },
+  "metadata": {
+    "description": "NVYLO Centralized Software Engineering Skills Studio — end-to-end SDLC, UI/UX, Web, Backend, Data, QA, DevOps, SRE, AppSec, and Mobile skills.",
+    "version": "1.0.0",
+    "repository": "https://github.com/akilaisadev/nvylo-skills",
+    "license": "MIT"
+  },
+  "plugins": [
+    {
+      "name": "nvylo-core",
+      "description": "Complete NVYLO Software Engineering skill suite (all 17 skills across the full SDLC).",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/nvylo",
+        "./skills/nvylo-grill",
+        "./skills/nvylo-architect",
+        "./skills/nvylo-ui-ux",
+        "./skills/nvylo-design-system",
+        "./skills/nvylo-web-frontend",
+        "./skills/nvylo-backend-api",
+        "./skills/nvylo-database",
+        "./skills/nvylo-tdd",
+        "./skills/nvylo-e2e-qa",
+        "./skills/nvylo-devops-infra",
+        "./skills/nvylo-observability-sre",
+        "./skills/nvylo-appsec",
+        "./skills/nvylo-debug",
+        "./skills/nvylo-review-git",
+        "./skills/nvylo-mobile",
+        "./skills/nvylo-verify-gate"
+      ]
+    },
+    {
+      "name": "nvylo-product-ui",
+      "description": "NVYLO UI/UX, Design Systems, and Web Frontend suite.",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/nvylo-ui-ux",
+        "./skills/nvylo-design-system",
+        "./skills/nvylo-web-frontend"
+      ]
+    },
+    {
+      "name": "nvylo-qa-devops-sec",
+      "description": "NVYLO QA, TDD, Playwright E2E, DevOps/IaC, SRE, and AppSec suite.",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/nvylo-tdd",
+        "./skills/nvylo-e2e-qa",
+        "./skills/nvylo-devops-infra",
+        "./skills/nvylo-observability-sre",
+        "./skills/nvylo-appsec",
+        "./skills/nvylo-verify-gate"
+      ]
+    }
+  ]
+}
