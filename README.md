@@ -1,11 +1,13 @@
 <div align="center">
 
+<img src="assets/nvylo-banner.png" alt="NVYLO Claude Code Skills Banner" width="100%" />
+
 # NVYLO — Production Claude Code & Agent Skills
 
 **One centralized Software Engineering skill suite for Claude Code, Cursor, Codex, Antigravity, Gemini CLI & OpenCode.**  
 *17 gate-enforced engineering skills + zero-dependency Python scanners covering Specs, UI/UX, Web, Backend, Postgres, TDD, Playwright QA, DevOps, SRE, AppSec & Mobile.*
 
-[![GitHub stars](https://img.shields.io/github/stars/akilaisadev/nvylo-skills?style=for-the-badge&color=yellow)](https://github.com/akilaisadev/nvylo-skills/stargazers)
+[![GitHub stars](https://img.shields.io/github/stars/akilaisadev/nvylo-claude-skills?style=for-the-badge&color=yellow)](https://github.com/akilaisadev/nvylo-claude-skills/stargazers)
 [![Skills](https://img.shields.io/badge/Skills-17_Suites-6366f1?style=for-the-badge)](#the-17-nvylo-engineering-skills)
 [![SDLC Coverage](https://img.shields.io/badge/SDLC-100%2B_Workflows-10b981?style=for-the-badge)](CATALOG.md)
 [![Zero Dependencies](https://img.shields.io/badge/Scanners-Stdlib_Python-f59e0b?style=for-the-badge)](#built-in-deterministic-scanners)
@@ -22,30 +24,30 @@
 ### Claude Code Plugin Marketplace (Recommended)
 Run inside Claude Code:
 ```bash
-/plugin marketplace add akilaisadev/nvylo-skills
-/plugin install nvylo-core@nvylo-skills
+/plugin marketplace add akilaisadev/nvylo-claude-skills
+/plugin install nvylo-core@nvylo-claude-skills
 ```
 Or install a focused bundle:
 ```bash
-/plugin install nvylo-product-ui@nvylo-skills      # UI/UX + Design Systems + Web Frontend
-/plugin install nvylo-qa-devops-sec@nvylo-skills   # TDD + Playwright QA + DevOps + SRE + AppSec
+/plugin install nvylo-product-ui@nvylo-claude-skills      # UI/UX + Design Systems + Web Frontend
+/plugin install nvylo-qa-devops-sec@nvylo-claude-skills   # TDD + Playwright QA + DevOps + SRE + AppSec
 ```
 
 ### Universal Skills CLI (`skills.sh` — Claude Code, Cursor, Codex, Gemini CLI, OpenCode)
 ```bash
-npx skills add akilaisadev/nvylo-skills
+npx skills add akilaisadev/nvylo-claude-skills
 ```
 
 ### One-Line Shell Installer (Linux / macOS, No Node Required)
 ```bash
 # Claude Code (~/.claude/skills)
-curl -fsSL https://raw.githubusercontent.com/akilaisadev/nvylo-skills/main/install.sh | bash
+curl -fsSL https://raw.githubusercontent.com/akilaisadev/nvylo-claude-skills/main/install.sh | bash
 
 # Google Antigravity (~/.gemini/config/skills)
-curl -fsSL https://raw.githubusercontent.com/akilaisadev/nvylo-skills/main/install.sh | bash -s -- --target antigravity
+curl -fsSL https://raw.githubusercontent.com/akilaisadev/nvylo-claude-skills/main/install.sh | bash -s -- --target antigravity
 
 # OpenAI Codex (~/.codex/skills)
-curl -fsSL https://raw.githubusercontent.com/akilaisadev/nvylo-skills/main/install.sh | bash -s -- --target codex
+curl -fsSL https://raw.githubusercontent.com/akilaisadev/nvylo-claude-skills/main/install.sh | bash -s -- --target codex
 ```
 
 ---
@@ -129,9 +131,22 @@ python3 scripts/skill_security_scan.py path/to/untrusted/SKILL.md
 
 Follows the open [`agentskills.io`](https://agentskills.io) `SKILL.md` standard and works out of the box with:
 
-- **Claude Code** (`/plugin marketplace add akilaisadev/nvylo-skills` or `~/.claude/skills/`)
+- **Claude Code** (`/plugin marketplace add akilaisadev/nvylo-claude-skills` or `~/.claude/skills/`)
 - **Google Antigravity** (`~/.gemini/config/skills/` or `.agents/skills/`)
-- **Cursor / Codex CLI / Gemini CLI / OpenCode** (`npx skills add akilaisadev/nvylo-skills`)
+- **Cursor / Codex CLI / Gemini CLI / OpenCode** (`npx skills add akilaisadev/nvylo-claude-skills`)
+
+---
+
+## FAQ
+
+**How does NVYLO avoid bloating Claude's context window?**  
+Each skill uses progressive disclosure: only the short YAML `name` and `description` load up front, and the full `SKILL.md` loads only when triggered for that domain.
+
+**Can I install only UI/UX or QA skills instead of all 17?**  
+Yes. Install `nvylo-product-ui@nvylo-claude-skills` or `nvylo-qa-devops-sec@nvylo-claude-skills` via Claude Code plugins, or pass `--skill nvylo-ui-ux` to `scripts/nvylo_install.py`.
+
+**How do I verify third-party Claude skills are safe?**  
+Run `python3 scripts/skill_security_scan.py path/to/SKILL.md` to scan for prompt injection, hidden HTML instructions, remote pipe-to-shell commands, and credential access before installing.
 
 ---
 
@@ -139,4 +154,4 @@ Follows the open [`agentskills.io`](https://agentskills.io) `SKILL.md` standard 
 
 Pull requests for new division skills, language/framework references, and deterministic scanner rules are welcome—run `python3 scripts/validate_skills.py` and `python3 scripts/skill_security_scan.py skills` before opening a PR.
 
-If **NVYLO** upgraded your Claude Code workflow, drop a **Star** on [`akilaisadev/nvylo-skills`](https://github.com/akilaisadev/nvylo-skills) so more engineers can find it.
+If **NVYLO** upgraded your Claude Code workflow, drop a **Star** on [`akilaisadev/nvylo-claude-skills`](https://github.com/akilaisadev/nvylo-claude-skills) so more engineers can find it.

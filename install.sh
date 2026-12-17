@@ -1,8 +1,8 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-REPO_URL="${NVYLO_REPO_URL:-https://github.com/akilaisadev/nvylo-skills.git}"
-INSTALL_DIR="${NVYLO_INSTALL_DIR:-$HOME/.nvylo-skills}"
+REPO_URL="${NVYLO_REPO_URL:-https://github.com/akilaisadev/nvylo-claude-skills.git}"
+INSTALL_DIR="${NVYLO_INSTALL_DIR:-$HOME/.nvylo-claude-skills}"
 TARGET="claude"
 MODE="${NVYLO_MODE:-symlink}"
 EXTRA_ARGS=()
@@ -17,8 +17,8 @@ Usage:
   ./install.sh [--target claude|antigravity|codex|project] [--project-dir PATH] [--mode symlink|copy] [--skill NAME]
 
 Examples:
-  curl -fsSL https://raw.githubusercontent.com/akilaisadev/nvylo-skills/main/install.sh | bash
-  curl -fsSL https://raw.githubusercontent.com/akilaisadev/nvylo-skills/main/install.sh | bash -s -- --target antigravity
+  curl -fsSL https://raw.githubusercontent.com/akilaisadev/nvylo-claude-skills/main/install.sh | bash
+  curl -fsSL https://raw.githubusercontent.com/akilaisadev/nvylo-claude-skills/main/install.sh | bash -s -- --target antigravity
   ./install.sh --target project --project-dir /path/to/repo --mode copy
 EOF
       exit 0

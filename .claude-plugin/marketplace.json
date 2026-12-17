@@ -1,5 +1,5 @@
 {
-  "name": "nvylo-skills",
+  "name": "nvylo-claude-skills",
   "owner": {
     "name": "akilaisadev",
     "url": "https://github.com/akilaisadev"
@@ -7,7 +7,7 @@
   "metadata": {
     "description": "NVYLO Centralized Software Engineering Skills Studio — end-to-end SDLC, UI/UX, Web, Backend, Data, QA, DevOps, SRE, AppSec, and Mobile skills.",
     "version": "1.0.0",
-    "repository": "https://github.com/akilaisadev/nvylo-skills",
+    "repository": "https://github.com/akilaisadev/nvylo-claude-skills",
     "license": "MIT"
   },
   "plugins": [
