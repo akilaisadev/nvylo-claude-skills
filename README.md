@@ -1,96 +1,142 @@
-# NVYLO Skills — Centralized Software Engineering Skill Studio
+<div align="center">
 
-**NVYLO** is a centralized, multi-agent software engineering skills company. It synthesizes the strongest patterns from the open Agent Skills ecosystem (`anthropics/skills`, `obra/superpowers`, `mattpocock/skills`, `trailofbits/skills`, `vercel-labs/agent-skills`, `hashicorp/skills`, `supabase/agent-skills`, `nextlevelbuilder/ui-ux-pro-max-skill`, `pbakaus/impeccable`, `alirezarezvani/claude-skills`, `getsentry/skills`, `ollygarden/opentelemetry-agent-skills`, `expo/skills`, and `qaskills.sh`) into **17 cohesive, high-rigor NVYLO skills** backed by deterministic validation, security scanning, and UI quality scripts.
+# NVYLO — Production Claude Code & Agent Skills
 
-## Why NVYLO Is Better Than Raw Skill Packs
+**One centralized Software Engineering skill suite for Claude Code, Cursor, Codex, Antigravity, Gemini CLI & OpenCode.**  
+*17 gate-enforced engineering skills + zero-dependency Python scanners covering Specs, UI/UX, Web, Backend, Postgres, TDD, Playwright QA, DevOps, SRE, AppSec & Mobile.*
 
-1. **Zero Contradictions, One SDLC**: Instead of installing 100 disconnected skills that fight each other in context, NVYLO exposes one master director (`nvylo`) and 16 specialized division sub-skills that share uniform quality gates.
-2. **Hard Engineering Gates**:
-   - **Spec Gate (`nvylo-grill`)**: Ambiguous branches are resolved before code starts.
-   - **TDD Iron Law (`nvylo-tdd`)**: No production code without a failing test watched fail first.
-   - **Zero-Slop UI Gate (`nvylo-ui-ux`)**: Real design tokens, empty/loading/error states, WCAG 2.2 AA contrast, plus a deterministic static scanner (`scripts/ui_slop_check.py`).
-   - **AppSec & Supply-Chain Gate (`nvylo-appsec`)**: Differential security checks + third-party skill injection scanner (`scripts/skill_security_scan.py`).
-   - **Evidence Gate (`nvylo-verify-gate`)**: Never claim "done" or "passing" without fresh observed command output after the final edit.
-3. **Multi-Agent Native**: Uses the open `SKILL.md` standard compatible with **Claude Code**, **Antigravity**, **Codex**, **Cursor**, **Gemini CLI**, and **OpenCode**.
+[![GitHub stars](https://img.shields.io/github/stars/akilaisadev/nvylo-skills?style=for-the-badge&color=yellow)](https://github.com/akilaisadev/nvylo-skills/stargazers)
+[![Skills](https://img.shields.io/badge/Skills-17_Suites-6366f1?style=for-the-badge)](#the-17-nvylo-engineering-skills)
+[![SDLC Coverage](https://img.shields.io/badge/SDLC-100%2B_Workflows-10b981?style=for-the-badge)](CATALOG.md)
+[![Zero Dependencies](https://img.shields.io/badge/Scanners-Stdlib_Python-f59e0b?style=for-the-badge)](#built-in-deterministic-scanners)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue?style=for-the-badge)](LICENSE)
 
-## SDLC Routing Architecture
+[**Install in 10 Seconds**](#install-in-10-seconds) · [**Why NVYLO**](#why-nvylo-vs-random-skill-packs) · [**17 Skills**](#the-17-nvylo-engineering-skills) · [**Built-In Scanners**](#built-in-deterministic-scanners) · [**100-Skill Lineage**](CATALOG.md)
 
-```mermaid
-flowchart LR
-  U["User Request"] --> N["nvylo (Director)"]
-  N --> G["nvylo-grill / nvylo-architect"]
-  G --> D["nvylo-ui-ux / nvylo-design-system"]
-  G --> B["nvylo-web-frontend / nvylo-backend-api / nvylo-database / nvylo-mobile"]
-  D --> T["nvylo-tdd / nvylo-e2e-qa"]
-  B --> T
-  T --> S["nvylo-appsec / nvylo-review-git"]
-  S --> O["nvylo-devops-infra / nvylo-observability-sre"]
-  O --> V["nvylo-verify-gate"]
-```
+</div>
 
-## Skill Suites (17 Skills)
+---
 
-| Division | Skill | Focus |
-|---|---|---|
-| **Orchestrator** | [`nvylo`](skills/nvylo/SKILL.md) | Master SDLC director, sub-skill router, and cross-cutting gate enforcer |
-| **Strategy & Arch** | [`nvylo-grill`](skills/nvylo-grill/SKILL.md) | Relentless spec interrogation, decision-tree resolution, `GLOSSARY.md` & ADRs |
-| **Strategy & Arch** | [`nvylo-architect`](skills/nvylo-architect/SKILL.md) | System design, domain modeling, API contracts, and phased execution plans |
-| **UI / UX & Design** | [`nvylo-ui-ux`](skills/nvylo-ui-ux/SKILL.md) | Anti-AI-slop design craft, typography, motion, states, WCAG 2.2 AA accessibility |
-| **UI / UX & Design** | [`nvylo-design-system`](skills/nvylo-design-system/SKILL.md) | `DESIGN.md` tokens, Tailwind v4, `shadcn/ui`, Apple HIG / Material 3 rules |
-| **Web & Frontend** | [`nvylo-web-frontend`](skills/nvylo-web-frontend/SKILL.md) | React/Next.js App Router, composition patterns, Core Web Vitals, i18n |
-| **Backend & APIs** | [`nvylo-backend-api`](skills/nvylo-backend-api/SKILL.md) | REST/OpenAPI, GraphQL, FastAPI/NestJS/Edge Workers, Auth, Stripe webhooks |
-| **Databases & Data** | [`nvylo-database`](skills/nvylo-database/SKILL.md) | Postgres schemas, RLS, zero-downtime migrations, `EXPLAIN` tuning, data audits |
-| **QA & Testing** | [`nvylo-tdd`](skills/nvylo-tdd/SKILL.md) | Red-Green-Refactor TDD, pairwise matrices, property-based testing |
-| **QA & Testing** | [`nvylo-e2e-qa`](skills/nvylo-e2e-qa/SKILL.md) | Playwright E2E, Page Object Model, headless browser checks, flaky-test quarantine |
-| **DevOps & Cloud** | [`nvylo-devops-infra`](skills/nvylo-devops-infra/SKILL.md) | Docker, worktree Compose, CI/CD pipelines, Kubernetes/Helm, Terraform + `.tftest` |
-| **SRE & Observability** | [`nvylo-observability-sre`](skills/nvylo-observability-sre/SKILL.md) | OpenTelemetry, Sentry triage, SLOs/error budgets, incidents, profiling, FinOps |
-| **Security & AppSec** | [`nvylo-appsec`](skills/nvylo-appsec/SKILL.md) | Threat maps, OWASP hardening, SAST/Semgrep, diff security review, supply chain |
-| **Debug & Review** | [`nvylo-debug`](skills/nvylo-debug/SKILL.md) | 4-phase hypothesis-driven root-cause debugging before any fix |
-| **Debug & Review** | [`nvylo-review-git`](skills/nvylo-review-git/SKILL.md) | Two-stage spec+quality review, worktrees, atomic secret-safe commits |
-| **Mobile** | [`nvylo-mobile`](skills/nvylo-mobile/SKILL.md) | Expo / React Native / Flutter native UI, 60fps bridge perf, store release gates |
-| **Meta & Gate** | [`nvylo-verify-gate`](skills/nvylo-verify-gate/SKILL.md) | Pre-completion proof-of-execution gate + NVYLO skill factory |
+## Install in 10 Seconds
 
-## Quick Install (From Anywhere)
-
-### Option 1: Claude Code Plugin Marketplace (Recommended)
-
+### Claude Code Plugin Marketplace (Recommended)
 Run inside Claude Code:
-
 ```bash
 /plugin marketplace add akilaisadev/nvylo-skills
 /plugin install nvylo-core@nvylo-skills
 ```
-
-Or install only a focused bundle:
-
+Or install a focused bundle:
 ```bash
-/plugin install nvylo-product-ui@nvylo-skills
-/plugin install nvylo-qa-devops-sec@nvylo-skills
+/plugin install nvylo-product-ui@nvylo-skills      # UI/UX + Design Systems + Web Frontend
+/plugin install nvylo-qa-devops-sec@nvylo-skills   # TDD + Playwright QA + DevOps + SRE + AppSec
 ```
 
-### Option 2: Universal Skills CLI (`skills.sh`)
-
-Works with Claude Code, Antigravity, Cursor, Codex, Gemini CLI, and OpenCode:
-
+### Universal Skills CLI (`skills.sh` — Claude Code, Cursor, Codex, Gemini CLI, OpenCode)
 ```bash
 npx skills add akilaisadev/nvylo-skills
 ```
 
-### Option 3: One-Command Shell Installer (Linux / macOS)
-
+### One-Line Shell Installer (Linux / macOS, No Node Required)
 ```bash
-# Install all 17 NVYLO skills into Claude Code (~/.claude/skills)
+# Claude Code (~/.claude/skills)
 curl -fsSL https://raw.githubusercontent.com/akilaisadev/nvylo-skills/main/install.sh | bash
 
-# Or target Antigravity (~/.gemini/config/skills) or Codex (~/.codex/skills)
+# Google Antigravity (~/.gemini/config/skills)
 curl -fsSL https://raw.githubusercontent.com/akilaisadev/nvylo-skills/main/install.sh | bash -s -- --target antigravity
+
+# OpenAI Codex (~/.codex/skills)
 curl -fsSL https://raw.githubusercontent.com/akilaisadev/nvylo-skills/main/install.sh | bash -s -- --target codex
 ```
 
-### Local Validation & Scanners
+---
+
+## Why NVYLO vs. Random Skill Packs
+
+Most awesome lists leave you with 50 disconnected `SKILL.md` files that contradict each other and bloat your context window. **NVYLO** consolidates the strongest engineering workflows from `anthropics/skills`, `obra/superpowers`, `mattpocock/skills`, `trailofbits/skills`, `vercel-labs/agent-skills`, `hashicorp/skills`, `supabase/agent-skills`, `nextlevelbuilder/ui-ux-pro-max-skill`, `pbakaus/impeccable`, `getsentry/skills`, `alirezarezvani/claude-skills`, and `qaskills.sh` into **one non-overlapping SDLC system**.
+
+| Without NVYLO | With NVYLO |
+|---|---|
+| Agent starts coding on vague requirements | **`nvylo-grill`** resolves every decision branch before code starts |
+| Generic "AI slop" cards, gradients, and missing error states | **`nvylo-ui-ux`** + **`ui_slop_check.py`** enforce design tokens, states & WCAG 2.2 AA |
+| Tests written after code (or mocked into passing) | **`nvylo-tdd`** enforces strict Red-Green-Refactor (no code without a failing test) |
+| Guesswork debugging patches symptoms | **`nvylo-debug`** enforces 4-phase root-cause tracing + 3-strike escalation |
+| Subtle IDOR, SQLi, or prompt-injected skills slip in | **`nvylo-appsec`** + **`skill_security_scan.py`** audit diffs & third-party `SKILL.md`s |
+| Agent claims "done" without running checks | **`nvylo-verify-gate`** blocks completion claims without fresh exit-0 output |
+
+---
+
+## End-to-End SDLC Workflow
+
+```mermaid
+flowchart LR
+  U["Feature / Bug / Idea"] --> N["nvylo (Director)"]
+  N --> G["nvylo-grill -> nvylo-architect"]
+  G --> D["nvylo-design-system -> nvylo-ui-ux"]
+  G --> B["nvylo-web-frontend / nvylo-backend-api / nvylo-database / nvylo-mobile"]
+  D --> T["nvylo-tdd -> nvylo-e2e-qa"]
+  B --> T
+  T --> S["nvylo-appsec -> nvylo-review-git"]
+  S --> O["nvylo-devops-infra -> nvylo-observability-sre"]
+  O --> V["nvylo-verify-gate"]
+```
+
+---
+
+## The 17 NVYLO Engineering Skills
+
+| Division | Skill | What It Does |
+|---|---|---|
+| **Director** | [`nvylo`](skills/nvylo/SKILL.md) | Master SDLC router and cross-cutting quality gate enforcer |
+| **Specs & Strategy** | [`nvylo-grill`](skills/nvylo-grill/SKILL.md) | Relentless spec interrogation, decision-tree resolution, `GLOSSARY.md` |
+| **Architecture** | [`nvylo-architect`](skills/nvylo-architect/SKILL.md) | Domain modeling, ADRs, vertical-slice plans, legacy strangler-fig migration |
+| **UI / UX Craft** | [`nvylo-ui-ux`](skills/nvylo-ui-ux/SKILL.md) | Anti-AI-slop design director, typography, motion, edge states, WCAG 2.2 AA |
+| **Design Systems** | [`nvylo-design-system`](skills/nvylo-design-system/SKILL.md) | `DESIGN.md` semantic tokens, Tailwind v4, `shadcn/ui`, Apple HIG / Material 3 |
+| **Web Frontend** | [`nvylo-web-frontend`](skills/nvylo-web-frontend/SKILL.md) | React, Next.js App Router, composition patterns, Core Web Vitals, i18n |
+| **Backend & APIs** | [`nvylo-backend-api`](skills/nvylo-backend-api/SKILL.md) | REST/OpenAPI, GraphQL, FastAPI/NestJS/Workers, Better Auth, Stripe webhooks |
+| **Databases** | [`nvylo-database`](skills/nvylo-database/SKILL.md) | Postgres schemas, RLS, zero-downtime migrations, `EXPLAIN` tuning, ClickHouse |
+| **QA & TDD** | [`nvylo-tdd`](skills/nvylo-tdd/SKILL.md) | Red-Green-Refactor TDD, pairwise PICT matrices, property-based testing |
+| **Browser & API QA** | [`nvylo-e2e-qa`](skills/nvylo-e2e-qa/SKILL.md) | Playwright E2E, Page Object Model, API contract suites, flaky test quarantine |
+| **DevOps & Cloud** | [`nvylo-devops-infra`](skills/nvylo-devops-infra/SKILL.md) | Multi-stage Docker, worktree Compose, CI/CD, Kubernetes/Helm, Terraform `.tftest` |
+| **SRE & Observability** | [`nvylo-observability-sre`](skills/nvylo-observability-sre/SKILL.md) | OpenTelemetry, Sentry triage, SLO burn-rate alerts, incidents, FinOps |
+| **Security & AppSec** | [`nvylo-appsec`](skills/nvylo-appsec/SKILL.md) | Threat modeling, OWASP/IDOR checks, Semgrep/SAST, supply-chain & skill auditing |
+| **Debugging** | [`nvylo-debug`](skills/nvylo-debug/SKILL.md) | 4-phase backward dataflow root-cause debugging before any edit |
+| **Code Review & Git** | [`nvylo-review-git`](skills/nvylo-review-git/SKILL.md) | Two-stage spec+quality PR review, git worktrees, secret-safe atomic commits |
+| **Mobile** | [`nvylo-mobile`](skills/nvylo-mobile/SKILL.md) | Expo / React Native / Flutter native UI, 60fps perf, iOS/Android store gates |
+| **Verification Gate** | [`nvylo-verify-gate`](skills/nvylo-verify-gate/SKILL.md) | Mandatory fresh-proof completion gate + NVYLO skill factory |
+
+See [CATALOG.md](CATALOG.md) for the full mapping across 100+ ecosystem capabilities.
+
+---
+
+## Built-In Deterministic Scanners
+
+Every scanner uses **Python 3 standard library only** (zero `pip install`):
 
 ```bash
+# Validate all SKILL.md frontmatter, links, skills.json, and marketplace.json
 python3 scripts/validate_skills.py
-python3 scripts/ui_slop_check.py /path/to/frontend/src
-python3 scripts/skill_security_scan.py /path/to/untrusted/SKILL.md
+
+# Scan frontend HTML/JSX/TSX/Astro/Vue/Svelte/CSS for UI slop & accessibility bugs
+python3 scripts/ui_slop_check.py path/to/src
+
+# Security-lint any external SKILL.md for prompt injection or unsafe shell patterns
+python3 scripts/skill_security_scan.py path/to/untrusted/SKILL.md
 ```
+
+---
+
+## Multi-Agent Compatibility
+
+Follows the open [`agentskills.io`](https://agentskills.io) `SKILL.md` standard and works out of the box with:
+
+- **Claude Code** (`/plugin marketplace add akilaisadev/nvylo-skills` or `~/.claude/skills/`)
+- **Google Antigravity** (`~/.gemini/config/skills/` or `.agents/skills/`)
+- **Cursor / Codex CLI / Gemini CLI / OpenCode** (`npx skills add akilaisadev/nvylo-skills`)
+
+---
+
+## Contributing & Starring
+
+Pull requests for new division skills, language/framework references, and deterministic scanner rules are welcome—run `python3 scripts/validate_skills.py` and `python3 scripts/skill_security_scan.py skills` before opening a PR.
+
+If **NVYLO** upgraded your Claude Code workflow, drop a **Star** on [`akilaisadev/nvylo-skills`](https://github.com/akilaisadev/nvylo-skills) so more engineers can find it.
